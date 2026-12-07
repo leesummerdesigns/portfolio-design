@@ -167,3 +167,21 @@ body,
   border:2.5px solid var(--color-black);
   border-radius:0;
   box-shadow:6px 6px 0 var(--color-black)}
+
+/* --- compact CV download (resume, under the photo) ----------- */
+.cv-mini{
+  display:flex;flex-wrap:wrap;align-items:center;gap:8px;
+  margin:-44px 0 60px;
+  font-family:var(--font-mono);font-size:12px}
+.cv-mini-label{
+  margin-right:4px;color:var(--color-black);
+  text-transform:uppercase;letter-spacing:.5px}
+.cv-mini-btn{
+  display:inline-flex;align-items:center;gap:5px;
+  padding:5px 10px;
+  border:1.5px solid var(--color-black);
+  color:var(--color-black);background:transparent;
+  text-decoration:none;line-height:1.2;
+  transition:var(--transition)}
+.cv-mini-btn:hover{background:var(--color-black);color:var(--color-white)}
+.cv-mini-btn svg{width:12px;height:12px}

@@ -33,6 +33,7 @@
 - [Design System Specialist](https://design.louishenrich.com/pages/design-system-specialist.html): Design system work
 - [About](https://design.louishenrich.com/pages/about.html): Background and biography
 - [Resume](https://design.louishenrich.com/pages/resume.html): Career history
+- [CV (PDF)](https://design.louishenrich.com/files/louis-henrich-cv.pdf): Full CV of Louis Henrich as a downloadable PDF; also available as a single-file web page at https://design.louishenrich.com/pages/cv.html
 - [Blog](https://design.louishenrich.com/pages/blog.html): Articles on design systems and how AI is changing design work
 
 ## Contact
